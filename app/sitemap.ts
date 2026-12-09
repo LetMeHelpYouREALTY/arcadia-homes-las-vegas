@@ -3,7 +3,7 @@ import { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.arcadiahomeslasvegas.com";
   /** Stable lastmod — update when URLs or priorities change materially */
-  const lastModified = new Date("2026-10-17T00:00:00.000Z");
+  const lastModified = new Date("2026-12-09T00:00:00.000Z");
 
   // Core pages
   const corePages = [

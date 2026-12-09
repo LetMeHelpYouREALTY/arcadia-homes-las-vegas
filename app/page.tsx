@@ -70,7 +70,7 @@ const homeStructuredData = combineSchemas(
     name: homeTitle,
     description: homeDescription,
     url: "/",
-    dateModified: "2026-10-17",
+    dateModified: "2026-12-09",
     aboutId: `${siteConfig.url}/neighborhoods/arcadia#place`,
     primaryImage: siteConfig.ogImage.path,
     speakableSelectors: ["#hero-heading", "#arcadia-summary"],
@@ -178,7 +178,7 @@ export default function Home() {
               <p className="text-lg text-slate-700 mb-6">
                 Boutique gated community of 40 luxury single-family homes in Summerlin West 89138.
                 Japanese-inspired, eco-friendly design in Grand Park village. Three floor plans from
-                $1.5M–$2M+. Learn more and explore availability.
+                about $1.44M (builder base prices, December 2026). Learn more and explore availability.
               </p>
               <Link
                 href="/neighborhoods/arcadia"
@@ -311,7 +311,7 @@ export default function Home() {
 
         {/* Last Updated */}
         <div className="bg-slate-100 py-4 text-center text-sm text-slate-500">
-          Last Updated: October 2026 | arcadiahomeslasvegas.com — Arcadia Homes Las Vegas
+          Last Updated: December 2026 | arcadiahomeslasvegas.com — Arcadia Homes Las Vegas
         </div>
       </main>
       <Footer />

@@ -61,7 +61,7 @@ export const metadata: Metadata = {
 const arcadiaFaqs = [
   {
     q: "What are Arcadia homes in Las Vegas?",
-    a: "Arcadia is a gated community of 40 luxury single-family homes in Summerlin West, Las Vegas 89138, located in Grand Park Village near Red Rock Canyon. Homes range from 3,176 to 3,399 sq ft with Japanese-inspired design, eco-friendly construction, and prices from $1.5M to $2M+.",
+    a: "Arcadia is a gated community of 40 luxury single-family homes in Summerlin West, Las Vegas 89138, located in Grand Park Village near Red Rock Canyon. Homes range from 3,176 to 3,399 sq ft with Japanese-inspired design, eco-friendly construction, and builder base prices from $1,444,990 (December 2026).",
   },
   {
     q: "How many homes are in Arcadia Summerlin?",
@@ -69,7 +69,7 @@ const arcadiaFaqs = [
   },
   {
     q: "What floor plans are available at Arcadia Las Vegas?",
-    a: "Arcadia offers three floor plans — Bristlecone (3,176 sq ft, 3 bed/4.5 bath from $1,584,990), Juniper (3,209 sq ft, 4 bed/4.5 bath), and Pinyon (3,399 sq ft, 4 bed/5.5 bath with bonus room) — all two-story with 3-car garages.",
+    a: "Arcadia offers three floor plans — Bristlecone (3,176 sq ft, 3 bed/4.5 bath from $1,444,990), Juniper (3,209 sq ft, 4 bed/4.5 bath), and Pinyon (3,399 sq ft, 4 bed/4.5 bath with bonus room) — all two-story with 3-car garages.",
   },
   {
     q: "Who can represent buyers at Arcadia in Las Vegas?",
@@ -77,7 +77,7 @@ const arcadiaFaqs = [
   },
   {
     q: "Are there eco-friendly homes in Summerlin West?",
-    a: "Yes. Arcadia in Summerlin West features precision-engineered, sustainably built luxury homes with fire-resistant exteriors and wellness-focused design, priced from $1.5M.",
+    a: "Yes. Arcadia in Summerlin West features precision-engineered, sustainably built luxury homes with fire-resistant exteriors and wellness-focused design, with builder base prices from about $1.44M.",
   },
 ];
 
@@ -126,7 +126,7 @@ const arcadiaStructuredData = combineSchemas(
     url: canonicalUrl,
     isPartOf: { "@id": `${siteConfig.url}#website` },
     about: { "@id": `${canonicalUrl}#place` },
-    dateModified: "2026-10-17",
+    dateModified: "2026-12-09",
   },
   {
     "@context": "https://schema.org",
@@ -201,7 +201,7 @@ export default function ArcadiaPage() {
               <strong>Arcadia</strong> is a gated community of 40 luxury single-family
               homes in Summerlin West, Las Vegas 89138, located in Grand Park Village near Red Rock
               Canyon. Homes feature Japanese-inspired design, eco-friendly luxury construction, and
-              prices from $1.5M to $2M+.
+              builder base prices from about $1.44M.
             </p>
           </div>
           <RealScoutListings compact {...realscoutRange("/neighborhoods/arcadia")} />
@@ -216,8 +216,8 @@ export default function ArcadiaPage() {
                 Arcadia is a gated community of 40 luxury single-family homes in
                 Summerlin West, Las Vegas 89138, in Grand Park Village near Red Rock Canyon. The
                 community offers three floor plans (Bristlecone, Juniper, Pinyon) from 3,176 to
-                3,399 sq ft, with Japanese-inspired design, eco-friendly construction, and prices
-                from $1.5M to $2M+.
+                3,399 sq ft, with Japanese-inspired design, eco-friendly construction, and builder
+                base prices from about $1.44M.
               </p>
             </div>
           </section>

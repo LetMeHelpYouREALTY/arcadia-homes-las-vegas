@@ -1,3 +1,4 @@
+import { longDate } from "@/lib/vegas-market";
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
@@ -80,7 +81,7 @@ const structuredData = combineSchemas(
 
 const stats = [
   { value: usd(m.plans[0].basePrice), label: "Lowest builder base price", note: "Bristlecone plan" },
-  { value: usd(finished.price), label: "Finished home for sale now", note: finished.label },
+  { value: usd(finished.price), label: "Finished home for sale now", note: `${finished.label}; ${m.moveInReady.length} finished homes listed` },
   {
     value: String(m.builderClosings.count),
     label: "Builder closings",
@@ -163,13 +164,18 @@ export default function ArcadiaMarketReportPage() {
                       <td className="px-4 py-3">${perSqft(p.basePrice, p.sqft)}</td>
                     </tr>
                   ))}
-                  <tr className="bg-blue-50">
-                    <td className="px-4 py-3 font-semibold text-slate-900">{finished.label} (finished)</td>
-                    <td className="px-4 py-3">{finished.sqft.toLocaleString()} sq ft</td>
-                    <td className="px-4 py-3">{finishedPlan.beds} / {finishedPlan.baths}</td>
-                    <td className="px-4 py-3">{usd(finished.price)}</td>
-                    <td className="px-4 py-3">${perSqft(finished.price, finished.sqft)}</td>
-                  </tr>
+                  {m.moveInReady.map((f) => {
+                    const plan = m.plans.find((p) => p.name === f.plan)!;
+                    return (
+                      <tr key={f.label} className="bg-blue-50">
+                        <td className="px-4 py-3 font-semibold text-slate-900">{f.label} (finished)</td>
+                        <td className="px-4 py-3">{f.sqft.toLocaleString()} sq ft</td>
+                        <td className="px-4 py-3">{plan.beds} / {plan.baths}</td>
+                        <td className="px-4 py-3">{usd(f.price)}</td>
+                        <td className="px-4 py-3">${perSqft(f.price, f.sqft)}</td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
             </div>
@@ -197,8 +203,8 @@ export default function ArcadiaMarketReportPage() {
                 </p>
                 <p>
                   <strong>Arcadia sits well above its ZIP.</strong> The median list price across ZIP {m.zip} is{" "}
-                  {usd(m.zipContext.medianList)}, with homes taking a median {m.zipContext.medianDaysOnMarket}{" "}
-                  days to sell. Monthly HOA dues at Arcadia are ${m.hoaMonthly}, and Grand Park homes carry a
+                  {usd(m.zipContext.medianList)}, with a median {m.zipContext.medianDaysOnMarket}{" "}
+                  days on market (as of {longDate(m.zipContext.asOf)}). Monthly HOA dues at Arcadia are ${m.hoaMonthly}, and Grand Park homes carry a
                   special improvement district assessment.
                 </p>
               </div>

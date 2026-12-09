@@ -7,21 +7,24 @@
 export type Source = { label: string; url: string; checked: string };
 
 export const arcadiaMarket = {
-  month: "October 2026",
-  updated: "2026-10-17",
-  nextUpdate: "November 2026",
+  month: "December 2026",
+  updated: "2026-12-09",
+  nextUpdate: "January 2027",
   totalHomes: 40,
   zip: "89138",
   hoaMonthly: 179,
 
   plans: [
-    { name: "Bristlecone", sqft: 3176, beds: 3, baths: "4.5", basePrice: 1584990 },
-    { name: "Juniper", sqft: 3209, beds: 4, baths: "4.5", basePrice: 1620990 },
-    { name: "Pinyon", sqft: 3399, beds: 4, baths: "4.5", basePrice: 1674990 },
+    { name: "Bristlecone", sqft: 3176, beds: 3, baths: "4.5", basePrice: 1444990 },
+    { name: "Juniper", sqft: 3209, beds: 4, baths: "4.5", basePrice: 1480990 },
+    { name: "Pinyon", sqft: 3399, beds: 4, baths: "4.5", basePrice: 1534990 },
   ],
 
   /** Finished homes the builder is selling now. */
-  moveInReady: [{ label: "Pinyon, Homesite 37", plan: "Pinyon", sqft: 3399, price: 1990887 }],
+  moveInReady: [
+    { label: "Pinyon, Homesite 37", plan: "Pinyon", sqft: 3399, price: 1749950 },
+    { label: "Juniper, Homesite 39", plan: "Juniper", sqft: 3209, price: 1839950 },
+  ],
 
   builderClosings: {
     period: "January–June 2026",
@@ -34,18 +37,18 @@ export const arcadiaMarket = {
 
   /** ZIP 89138 context — the whole ZIP, not Arcadia alone. */
   zipContext: {
-    medianList: 827000,
-    medianDaysOnMarket: 39,
-    asOf: "2026-10-17",
-    activeListings: 373,
-    activeAsOf: "2026-09-29",
+    medianList: 830304,
+    medianDaysOnMarket: 46,
+    asOf: "2026-12-08",
+    activeListings: 301,
+    activeAsOf: "2026-12-08",
   },
 
   sources: [
     {
       label: "SHAWOOD — Arcadia plans and move-in-ready homes",
       url: "https://shawood.com/community/arcadia/",
-      checked: "2026-10-17",
+      checked: "2026-12-09",
     },
     {
       label: "Las Vegas Review-Journal — $1M-plus home sales (Home Builders Research, Jan–Jun 2026)",
@@ -55,7 +58,7 @@ export const arcadiaMarket = {
     {
       label: "Nevada Real Estate Group — Grand Park / ZIP 89138 MLS figures",
       url: "https://www.nevadarealestategroup.com/las-vegas/summerlin-grand-park/",
-      checked: "2026-10-17",
+      checked: "2026-12-09",
     },
     {
       label: "Homes.com — Arcadia HOA fee and home count",

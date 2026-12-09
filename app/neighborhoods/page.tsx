@@ -28,10 +28,10 @@ const neighborhoods = [
   {
     name: "Arcadia",
     slug: "arcadia",
-    medianPrice: "From $1.5M",
+    medianPrice: "From $1.44M",
     priceChange: "New",
     description:
-      "Boutique gated community of 40 luxury single-family homes in Summerlin West 89138. Grand Park village, Japanese-inspired design, $1.5M–$2M+.",
+      "Boutique gated community of 40 luxury single-family homes in Summerlin West 89138. Grand Park village, Japanese-inspired design, builder base prices from about $1.44M.",
     highlights: ["Summerlin West 89138", "Grand Park Village", "40 Homes", "New Construction", "Wellness-Focused"],
     lifestyleNote: "SHAWOOD new construction, Grand Park village, Summerlin West",
   },

@@ -58,7 +58,7 @@ export const neighborhoods = [
     name: "Arcadia at Grand Park",
     slug: "arcadia",
     description: "SHAWOOD luxury new construction in Grand Park village, Summerlin West",
-    medianPrice: "From $1.5M",
+    medianPrice: "From $1.44M",
     highlights: ["40 homes", "Grand Park village", "SHAWOOD", "Summerlin West"],
   },
   {

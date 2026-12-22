@@ -57,10 +57,8 @@ const personSchema = {
     name: "Berkshire Hathaway HomeServices Nevada Properties",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
-      postalCode: "89134",
     },
   },
   hasCredential: {
@@ -205,10 +203,10 @@ export default function AboutPage() {
                     </a>
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <address className="not-italic">
-                        9406 W Lake Mead Blvd, Suite 100<br />
-                        Las Vegas, NV 89134
-                      </address>
+                      <p>
+                        Berkshire Hathaway HomeServices Nevada Properties<br />
+                        License S.0197614.LLC
+                      </p>
                     </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />

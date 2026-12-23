@@ -33,6 +33,12 @@ const nextConfig = {
         destination: "https://www.arcadiahomeslasvegas.com/:path*",
         permanent: true,
       },
+      // This site has no Google Business Profile of its own
+      {
+        source: "/google-business",
+        destination: "/contact",
+        permanent: true,
+      },
       // Brokerage name lives in the footer only; old page folds into About
       {
         source: "/why-berkshire-hathaway",

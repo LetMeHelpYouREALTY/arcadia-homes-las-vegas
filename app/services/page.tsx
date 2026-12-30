@@ -375,7 +375,7 @@ export default function ServicesPage() {
               Local knowledge, a proven track record, and a commitment to putting your
               interests first.
             </p>
-            <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
+            <div className="grid md:grid-cols-4 gap-6 text-center mb-8">
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">500+</div>
                 <div className="text-slate-300 text-sm">Transactions</div>
@@ -387,6 +387,10 @@ export default function ServicesPage() {
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
                 <div className="text-slate-300 text-sm">Team Career Sales</div>
+              </div>
+              <div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">4.9★</div>
+                <div className="text-slate-300 text-sm">Realtor.com (51 reviews, December 2026)</div>
               </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">

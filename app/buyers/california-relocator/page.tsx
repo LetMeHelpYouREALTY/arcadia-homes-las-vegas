@@ -434,11 +434,11 @@ export default function CaliforniaRelocatorPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What about schools compared to California?
+                  How do school assignments work in Las Vegas?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada public schools overall rank lower than California's, and ratings vary
-                  school by school. Dr. Jan can tell you which public schools are assigned to any
+                  Public school assignments are set by Clark County School District by
+                  address, so check zoning with CCSD. Dr. Jan can tell you which public schools are assigned to any
                   home you're considering, so you can review them yourself. Private options are
                   also available.
                 </p>
@@ -446,24 +446,6 @@ export default function CaliforniaRelocatorPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "I've helped hundreds of California buyers make the move to Las Vegas. The most
-                common reaction? 'Why didn't we do this sooner?' Between the tax savings, the space,
-                and the lifestyle, most clients can't believe what their California equity buys here.
-                Licensed since 2008 · 35 years in Las Vegas, I guide you through every step of the
-                move—you don't have to figure this out alone."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Arcadia Homes Las Vegas</span>
-                </span>
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

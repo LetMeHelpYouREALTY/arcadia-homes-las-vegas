@@ -116,23 +116,6 @@ export default function InvestmentPropertiesPage() {
             </p>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Las Vegas rental yields are among the best in the country right now. But you need
-                to know which neighborhoods are appreciating and which have peaked. Not all zip
-                codes perform equally—I help investors identify the properties with the best
-                combination of cash flow and appreciation potential."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Arcadia Homes Las Vegas</span>
-                </span>
-              </cite>
-            </div>
-          </section>
 
           {/* Investment Services */}
           <section className="mb-16 max-w-5xl mx-auto">

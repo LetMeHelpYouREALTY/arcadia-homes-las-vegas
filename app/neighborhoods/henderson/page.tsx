@@ -285,23 +285,6 @@ export default function HendersonPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Henderson offers something for every budget—from condos in the $350,000s to guard-gated estates
-                over $2 million. Licensed since 2008 · 35 years in Las Vegas, I help clients cut through the options and find
-                the community that fits their lifestyle. There's a reason Henderson keeps winning 'Best Places
-                to Live' awards."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Arcadia Homes Las Vegas</span>
-                </span>
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

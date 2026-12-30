@@ -371,24 +371,6 @@ export default function LuxuryHomesPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-xl p-8">
-              <blockquote className="text-lg italic mb-4">
-                "Luxury buyers expect discretion, market expertise, and flawless execution. In this
-                price range, one wrong move can cost hundreds of thousands of dollars. My clients
-                trust me because I've led the Dr. Duffy Group to $127M+ in career sales and understand that their time
-                and privacy are worth more than any commission. Thirty-five years in Las Vegas real
-                estate gives me the local knowledge luxury transactions demand."
-              </blockquote>
-              <cite className="text-slate-300 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Arcadia Homes Las Vegas</span>
-                </span>
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

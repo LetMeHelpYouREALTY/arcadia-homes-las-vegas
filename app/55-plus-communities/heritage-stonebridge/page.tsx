@@ -375,25 +375,6 @@ export default function HeritageAtStonebridgePage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Heritage at Stonebridge attracts buyers who want a smaller,
-                private community without the sprawl of larger 55+ communities.
-                The guard gate is staffed—not just a code anyone can get. And the
-                Summerlin location puts Downtown Summerlin and Red Rock Canyon
-                minutes away. Licensed since 2008 · 35 years in Las Vegas, I help
-                buyers who prioritize quality over quantity find their fit here."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Arcadia Homes Las Vegas</span>
-                </span>
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-purple-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

@@ -290,24 +290,6 @@ export default function SunCityAnthemPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Sun City Anthem pairs Henderson's mountain scenery and two championship golf
-                courses with the Del Webb lifestyle. The views from the upper sections
-                are spectacular, and the Anthem Center rivals any resort clubhouse I've seen.
-                Licensed since 2008 · 35 years in Las Vegas, I help buyers find
-                the right balance of views, price, and proximity to amenities."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Arcadia Homes Las Vegas</span>
-                </span>
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-green-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

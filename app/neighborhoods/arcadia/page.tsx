@@ -292,22 +292,6 @@ export default function ArcadiaPage() {
             </div>
           </section>
 
-          {/* Dr. Jan Duffy Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                &quot;Arcadia represents the best of Summerlin: new construction with a focus on
-                wellness, sustainability, and thoughtful design. I help buyers navigate new
-                construction and find the right floor plan and lot for their lifestyle.&quot;
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                <span className="inline-flex items-center gap-3 not-italic">
-                  <AgentPhoto size={48} />
-                  <span>— Dr. Jan Duffy, Arcadia Homes Las Vegas</span>
-                </span>
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section — 5 AEO Q&As verbatim */}
           <section className="mb-16 max-w-4xl mx-auto">

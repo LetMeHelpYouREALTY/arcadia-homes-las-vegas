@@ -13,18 +13,9 @@ export interface Review {
   date?: string;
 }
 
-// Real Google reviews only (FTC 16 CFR 465): first name + last initial, no stock photos.
-// Source: Google Business Profile "Centennial Hills Real Estate | Homes by Dr. Jan Duffy".
-export const defaultReviews: Review[] = [
-  {
-    id: 1,
-    name: "Janis B.",
-    location: "Google review · Centennial Hills",
-    rating: 5,
-    text: "She is always ready to help you with your property. Five stars. Thank you Jan Duffy!",
-    date: "2024-10-19",
-  },
-];
+// Typed-in review quotes were removed on Dec 31, 2026 (not from a live feed). Pass real reviews
+// through the `reviews` prop; with none, the section links to Dr. Jan's Realtor.com reviews.
+export const defaultReviews: Review[] = [];
 
 interface ReviewsSectionProps {
   /** Custom reviews to display */
@@ -42,7 +33,7 @@ interface ReviewsSectionProps {
 export default function ReviewsSection({
   reviews = defaultReviews,
   title = "What Our Clients Say",
-  subtitle = "Real reviews from Dr. Jan Duffy's Google Business profiles",
+  subtitle = "Client reviews for Dr. Jan Duffy",
   googleReviewsUrl = "https://www.google.com/maps/search/?api=1&query=Centennial+Hills+Real+Estate+Homes+by+Dr.+Jan+Duffy",
   className = "",
 }: ReviewsSectionProps) {
@@ -56,6 +47,20 @@ export default function ReviewsSection({
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">{subtitle}</p>
         </div>
 
+        {reviews.length === 0 ? (
+          <p className="text-center text-lg text-slate-700">
+            Read Dr. Jan&apos;s client reviews on{" "}
+            <a
+              href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-blue-600 underline hover:text-blue-700"
+            >
+              Realtor.com
+            </a>{" "}
+            (4.9 from 51 reviews, December 2026).
+          </p>
+        ) : (
         <div className={`grid grid-cols-1 gap-8 mx-auto ${reviews.length === 1 ? "max-w-xl" : reviews.length === 2 ? "md:grid-cols-2 max-w-4xl" : "md:grid-cols-3 max-w-6xl"}`}>
           {reviews.map((review) => (
             <div
@@ -105,6 +110,7 @@ export default function ReviewsSection({
             </div>
           ))}
         </div>
+        )}
 
         {/* Google Reviews CTA */}
         <div className="text-center mt-12">
